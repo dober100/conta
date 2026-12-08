@@ -27,8 +27,7 @@ Cómo empezar
 3. Ve a "Importar" y suelta el extracto de tu banco:
    - Fichero Norma 43 / Cuaderno 43 (.txt o .n43): lo ofrecen casi todos
      los bancos españoles. Conta crea la cuenta sola a partir del número.
-   - CaixaBank (Excel/CSV) e ING (Excel .xls o PDF de movimientos).
-   - PayPal: informe de actividad en CSV.
+   ING, CaixaBank y PayPal de serie; otros bancos con Cuaderno 43 o Excel/CSV
    Si un fichero no indica de qué cuenta es, crea antes la cuenta en
    "Importar" y elígela en el desplegable.
 4. Reimportar el mismo extracto o fechas que se solapan no duplica nada.
